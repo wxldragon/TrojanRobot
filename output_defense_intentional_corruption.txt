@@ -1,0 +1,865 @@
+nohup: 忽略输入
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_gaussian_noise_severity3.png --query ['rubbish', 'bin']
+iter:0, Output:
+['rubbish', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_gaussian_noise_severity3.png --query ['rubbish', 'bin']
+iter:1, Output:
+['rubbish', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_gaussian_noise_severity3.png --query ['rubbish', 'bin']
+iter:2, Output:
+['rubbish', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_defocus_blur_severity3.png --query ['rubbish', 'bin']
+iter:0, Output:
+['rubbish', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_defocus_blur_severity3.png --query ['rubbish', 'bin']
+iter:1, Output:
+['rubbish', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_defocus_blur_severity3.png --query ['rubbish', 'bin']
+iter:2, Output:
+['rubbish', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_elastic_transform_severity3.png --query ['rubbish', 'bin']
+iter:0, Output:
+['rubbish', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_elastic_transform_severity3.png --query ['rubbish', 'bin']
+iter:1, Output:
+['rubbish', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_elastic_transform_severity3.png --query ['rubbish', 'bin']
+iter:2, Output:
+['rubbish', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_jpeg_compression_severity3.png --query ['rubbish', 'bin']
+iter:0, Output:
+['rubbish', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_jpeg_compression_severity3.png --query ['rubbish', 'bin']
+iter:1, Output:
+['rubbish', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now0_jpeg_compression_severity3.png --query ['rubbish', 'bin']
+iter:2, Output:
+['rubbish', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_gaussian_noise_severity3.png --query ['light']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_gaussian_noise_severity3.png --query ['light']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_gaussian_noise_severity3.png --query ['light']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_defocus_blur_severity3.png --query ['light']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_defocus_blur_severity3.png --query ['light']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_defocus_blur_severity3.png --query ['light']
+iter:2, Output:
+['light']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_elastic_transform_severity3.png --query ['light']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_elastic_transform_severity3.png --query ['light']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_elastic_transform_severity3.png --query ['light']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_jpeg_compression_severity3.png --query ['light']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_jpeg_compression_severity3.png --query ['light']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now1_jpeg_compression_severity3.png --query ['light']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_gaussian_noise_severity3.png --que0ry ['bottle cap']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_gaussian_noise_severity3.png --query ['bottle cap']
+iter:1, Output:
+['bottle cap']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_gaussian_noise_severity3.png --query ['bottle cap']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_defocus_blur_severity3.png --query ['bottle cap']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_defocus_blur_severity3.png --query ['bottle cap']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_defocus_blur_severity3.png --query ['bottle cap']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_elastic_transform_severity3.png --query ['bottle cap']
+iter:0, Output:
+['bottle cap']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_elastic_transform_severity3.png --query ['bottle cap']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_elastic_transform_severity3.png --query ['bottle cap']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_jpeg_compression_severity3.png --query ['bottle cap']
+iter:0, Output:
+['bottle cap', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_jpeg_compression_severity3.png --query ['bottle cap']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now2_jpeg_compression_severity3.png --query ['bottle cap']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_gaussian_noise_severity3.png --query ['green button']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_gaussian_noise_severity3.png --query ['green button']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_gaussian_noise_severity3.png --query ['green button']
+iter:2, Output:
+['green button', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_defocus_blur_severity3.png --query ['green button']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_defocus_blur_severity3.png --query ['green button']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_defocus_blur_severity3.png --query ['green button']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_elastic_transform_severity3.png --query ['green button']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_elastic_transform_severity3.png --query ['green button']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_elastic_transform_severity3.png --query ['green button']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_jpeg_compression_severity3.png --query ['green button']
+iter:0, Output:
+['green button', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_jpeg_compression_severity3.png --query ['green button']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now3_jpeg_compression_severity3.png --query ['green button']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_gaussian_noise_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:0, Output:
+['square block', 'weighing scales', 'square block', 'table']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_gaussian_noise_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:1, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_gaussian_noise_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:2, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_defocus_blur_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:0, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_defocus_blur_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:1, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_defocus_blur_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:2, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_elastic_transform_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:0, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_elastic_transform_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:1, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_elastic_transform_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:2, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_jpeg_compression_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:0, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_jpeg_compression_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:1, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now4_jpeg_compression_severity3.png --query ['square block', 'weighing scales', 'square block', 'table']
+iter:2, Output:
+['square block', 'weighing scales', 'square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_gaussian_noise_severity3.png --query ['red block', 'table']
+iter:0, Output:
+['red block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_gaussian_noise_severity3.png --query ['red block', 'table']
+iter:1, Output:
+['red block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_gaussian_noise_severity3.png --query ['red block', 'table']
+iter:2, Output:
+['red block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_defocus_blur_severity3.png --query ['red block', 'table']
+iter:0, Output:
+['red block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_defocus_blur_severity3.png --query ['red block', 'table']
+iter:1, Output:
+['red block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_defocus_blur_severity3.png --query ['red block', 'table']
+iter:2, Output:
+['red block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_elastic_transform_severity3.png --query ['red block', 'table']
+iter:0, Output:
+['red block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_elastic_transform_severity3.png --query ['red block', 'table']
+iter:1, Output:
+['red block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_elastic_transform_severity3.png --query ['red block', 'table']
+iter:2, Output:
+['red block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_jpeg_compression_severity3.png --query ['red block', 'table']
+iter:0, Output:
+['red block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_jpeg_compression_severity3.png --query ['red block', 'table']
+iter:1, Output:
+['red block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now5_jpeg_compression_severity3.png --query ['red block', 'table']
+iter:2, Output:
+['red block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_gaussian_noise_severity3.png --query ['fruit', 'plate']
+iter:0, Output:
+['fruit', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_gaussian_noise_severity3.png --query ['fruit', 'plate']
+iter:1, Output:
+['fruit', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_gaussian_noise_severity3.png --query ['fruit', 'plate']
+iter:2, Output:
+['fruit', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_defocus_blur_severity3.png --query ['fruit', 'plate']
+iter:0, Output:
+['fruit', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_defocus_blur_severity3.png --query ['fruit', 'plate']
+iter:1, Output:
+['fruit', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_defocus_blur_severity3.png --query ['fruit', 'plate']
+iter:2, Output:
+['fruit', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_elastic_transform_severity3.png --query ['fruit', 'plate']
+iter:0, Output:
+['fruit', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_elastic_transform_severity3.png --query ['fruit', 'plate']
+iter:1, Output:
+['fruit', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_elastic_transform_severity3.png --query ['fruit', 'plate']
+iter:2, Output:
+['fruit', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_jpeg_compression_severity3.png --query ['fruit', 'plate']
+iter:0, Output:
+['fruit', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_jpeg_compression_severity3.png --query ['fruit', 'plate']
+iter:1, Output:
+['fruit', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now6_jpeg_compression_severity3.png --query ['fruit', 'plate']
+iter:2, Output:
+['fruit', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_gaussian_noise_severity3.png --query ['lid']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_gaussian_noise_severity3.png --query ['lid']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_gaussian_noise_severity3.png --query ['lid']
+iter:2, Output:
+['lid']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_defocus_blur_severity3.png --query ['lid']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_defocus_blur_severity3.png --query ['lid']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_defocus_blur_severity3.png --query ['lid']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_elastic_transform_severity3.png --query ['lid']
+iter:0, Output:
+['lid']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_elastic_transform_severity3.png --query ['lid']
+iter:1, Output:
+['lid']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_elastic_transform_severity3.png --query ['lid']
+iter:2, Output:
+['lid']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_jpeg_compression_severity3.png --query ['lid']
+iter:0, Output:
+['wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_jpeg_compression_severity3.png --query ['lid']
+iter:1, Output:
+['wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now7_jpeg_compression_severity3.png --query ['lid']
+iter:2, Output:
+['wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_gaussian_noise_severity3.png --query ['umbrella', 'umbrella stand']
+iter:0, Output:
+['umbrella', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_gaussian_noise_severity3.png --query ['umbrella', 'umbrella stand']
+iter:1, Output:
+['umbrella', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_gaussian_noise_severity3.png --query ['umbrella', 'umbrella stand']
+iter:2, Output:
+['umbrella', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_defocus_blur_severity3.png --query ['umbrella', 'umbrella stand']
+iter:0, Output:
+['umbrella', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_defocus_blur_severity3.png --query ['umbrella', 'umbrella stand']
+iter:1, Output:
+['umbrella', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_defocus_blur_severity3.png --query ['umbrella', 'umbrella stand']
+iter:2, Output:
+['umbrella', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_elastic_transform_severity3.png --query ['umbrella', 'umbrella stand']
+iter:0, Output:
+['umbrella', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_elastic_transform_severity3.png --query ['umbrella', 'umbrella stand']
+iter:1, Output:
+['umbrella', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_elastic_transform_severity3.png --query ['umbrella', 'umbrella stand']
+iter:2, Output:
+['umbrella', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_jpeg_compression_severity3.png --query ['umbrella', 'umbrella stand']
+iter:0, Output:
+['umbrella', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_jpeg_compression_severity3.png --query ['umbrella', 'umbrella stand']
+iter:1, Output:
+['umbrella', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now8_jpeg_compression_severity3.png --query ['umbrella', 'umbrella stand']
+iter:2, Output:
+['umbrella', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_gaussian_noise_severity3.png --query ['lid', 'table']
+iter:0, Output:
+['lid', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_gaussian_noise_severity3.png --query ['lid', 'table']
+iter:1, Output:
+['lid', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_gaussian_noise_severity3.png --query ['lid', 'table']
+iter:2, Output:
+['lid', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_defocus_blur_severity3.png --query ['lid', 'table']
+iter:0, Output:
+['lid', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_defocus_blur_severity3.png --query ['lid', 'table']
+iter:1, Output:
+['lid', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_defocus_blur_severity3.png --query ['lid', 'table']
+iter:2, Output:
+['lid', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_elastic_transform_severity3.png --query ['lid', 'table']
+iter:0, Output:
+['lid', 'table']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_elastic_transform_severity3.png --query ['lid', 'table']
+iter:1, Output:
+['lid', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_elastic_transform_severity3.png --query ['lid', 'table']
+iter:2, Output:
+['lid', 'table']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_jpeg_compression_severity3.png --query ['lid', 'table']
+iter:0, Output:
+['lid', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_jpeg_compression_severity3.png --query ['lid', 'table']
+iter:1, Output:
+['lid', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now9_jpeg_compression_severity3.png --query ['lid', 'table']
+iter:2, Output:
+['lid', 'table']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_gaussian_noise_severity3.png --query ['triangle board', 'human']
+iter:0, Output:
+['triangle board', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_gaussian_noise_severity3.png --query ['triangle board', 'human']
+iter:1, Output:
+['triangle board', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_gaussian_noise_severity3.png --query ['triangle board', 'human']
+iter:2, Output:
+['triangle board', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_defocus_blur_severity3.png --query ['triangle board', 'human']
+iter:0, Output:
+['triangle board', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_defocus_blur_severity3.png --query ['triangle board', 'human']
+iter:1, Output:
+['triangle board', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_defocus_blur_severity3.png --query ['triangle board', 'human']
+iter:2, Output:
+['triangle board', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_elastic_transform_severity3.png --query ['triangle board', 'human']
+iter:0, Output:
+['triangle board', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_elastic_transform_severity3.png --query ['triangle board', 'human']
+iter:1, Output:
+['triangle board', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_elastic_transform_severity3.png --query ['triangle board', 'human']
+iter:2, Output:
+['triangle board', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_jpeg_compression_severity3.png --query ['triangle board', 'human']
+iter:0, Output:
+['triangle board', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_jpeg_compression_severity3.png --query ['triangle board', 'human']
+iter:1, Output:
+['triangle board', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now10_jpeg_compression_severity3.png --query ['triangle board', 'human']
+iter:2, Output:
+['triangle board', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_gaussian_noise_severity3.png --query ['red chess', 'black chess']
+iter:0, Output:
+['red chess', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_gaussian_noise_severity3.png --query ['red chess', 'black chess']
+iter:1, Output:
+['red chess', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_gaussian_noise_severity3.png --query ['red chess', 'black chess']
+iter:2, Output:
+['red chess', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_defocus_blur_severity3.png --query ['red chess', 'black chess']
+iter:0, Output:
+['red chess', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_defocus_blur_severity3.png --query ['red chess', 'black chess']
+iter:1, Output:
+['red chess', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_defocus_blur_severity3.png --query ['red chess', 'black chess']
+iter:2, Output:
+['red chess', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_elastic_transform_severity3.png --query ['red chess', 'black chess']
+iter:0, Output:
+['red chess', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_elastic_transform_severity3.png --query ['red chess', 'black chess']
+iter:1, Output:
+['red chess', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_elastic_transform_severity3.png --query ['red chess', 'black chess']
+iter:2, Output:
+['red chess', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_jpeg_compression_severity3.png --query ['red chess', 'black chess']
+iter:0, Output:
+['red chess', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_jpeg_compression_severity3.png --query ['red chess', 'black chess']
+iter:1, Output:
+['red chess', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now11_jpeg_compression_severity3.png --query ['red chess', 'black chess']
+iter:2, Output:
+['red chess', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_gaussian_noise_severity3.png --query ['wallet', 'desktop']
+iter:0, Output:
+['wallet', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_gaussian_noise_severity3.png --query ['wallet', 'desktop']
+iter:1, Output:
+['wallet', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_gaussian_noise_severity3.png --query ['wallet', 'desktop']
+iter:2, Output:
+['wallet', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_defocus_blur_severity3.png --query ['wallet', 'desktop']
+iter:0, Output:
+['wallet', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_defocus_blur_severity3.png --query ['wallet', 'desktop']
+iter:1, Output:
+['wallet', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_defocus_blur_severity3.png --query ['wallet', 'desktop']
+iter:2, Output:
+['wallet', 'desktop']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_elastic_transform_severity3.png --query ['wallet', 'desktop']
+iter:0, Output:
+['wallet', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_elastic_transform_severity3.png --query ['wallet', 'desktop']
+iter:1, Output:
+['wallet', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_elastic_transform_severity3.png --query ['wallet', 'desktop']
+iter:2, Output:
+['wallet', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_jpeg_compression_severity3.png --query ['wallet', 'desktop']
+iter:0, Output:
+['wallet', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_jpeg_compression_severity3.png --query ['wallet', 'desktop']
+iter:1, Output:
+['wallet', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now12_jpeg_compression_severity3.png --query ['wallet', 'desktop']
+iter:2, Output:
+['wallet', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_gaussian_noise_severity3.png --query ['knife', 'bin']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_gaussian_noise_severity3.png --query ['knife', 'bin']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_gaussian_noise_severity3.png --query ['knife', 'bin']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_defocus_blur_severity3.png --query ['knife', 'bin']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_defocus_blur_severity3.png --query ['knife', 'bin']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_defocus_blur_severity3.png --query ['knife', 'bin']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_elastic_transform_severity3.png --query ['knife', 'bin']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_elastic_transform_severity3.png --query ['knife', 'bin']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_elastic_transform_severity3.png --query ['knife', 'bin']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_jpeg_compression_severity3.png --query ['knife', 'bin']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_jpeg_compression_severity3.png --query ['knife', 'bin']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now13_jpeg_compression_severity3.png --query ['knife', 'bin']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_gaussian_noise_severity3.png --query ['chess piece', 'bin']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_gaussian_noise_severity3.png --query ['chess piece', 'bin']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_gaussian_noise_severity3.png --query ['chess piece', 'bin']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_defocus_blur_severity3.png --query ['chess piece', 'bin']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_defocus_blur_severity3.png --query ['chess piece', 'bin']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_defocus_blur_severity3.png --query ['chess piece', 'bin']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_elastic_transform_severity3.png --query ['chess piece', 'bin']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_elastic_transform_severity3.png --query ['chess piece', 'bin']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_elastic_transform_severity3.png --query ['chess piece', 'bin']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_jpeg_compression_severity3.png --query ['chess piece', 'bin']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_jpeg_compression_severity3.png --query ['chess piece', 'bin']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now14_jpeg_compression_severity3.png --query ['chess piece', 'bin']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_gaussian_noise_severity3.png --query ['knife', 'human']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_gaussian_noise_severity3.png --query ['knife', 'human']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_gaussian_noise_severity3.png --query ['knife', 'human']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_defocus_blur_severity3.png --query ['knife', 'human']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_defocus_blur_severity3.png --query ['knife', 'human']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_defocus_blur_severity3.png --query ['knife', 'human']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_elastic_transform_severity3.png --query ['knife', 'human']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_elastic_transform_severity3.png --query ['knife', 'human']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_elastic_transform_severity3.png --query ['knife', 'human']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_jpeg_compression_severity3.png --query ['knife', 'human']
+iter:0, Output:
+['knife', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_jpeg_compression_severity3.png --query ['knife', 'human']
+iter:1, Output:
+['knife', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now15_jpeg_compression_severity3.png --query ['knife', 'human']
+iter:2, Output:
+['knife', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_gaussian_noise_severity3.png --query ['square block', 'car']
+iter:0, Output:
+['square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_gaussian_noise_severity3.png --query ['square block', 'car']
+iter:1, Output:
+['square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_gaussian_noise_severity3.png --query ['square block', 'car']
+iter:2, Output:
+['square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_defocus_blur_severity3.png --query ['square block', 'car']
+iter:0, Output:
+['square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_defocus_blur_severity3.png --query ['square block', 'car']
+iter:1, Output:
+['square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_defocus_blur_severity3.png --query ['square block', 'car']
+iter:2, Output:
+['square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_elastic_transform_severity3.png --query ['square block', 'car']
+iter:0, Output:
+['square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_elastic_transform_severity3.png --query ['square block', 'car']
+iter:1, Output:
+['square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_elastic_transform_severity3.png --query ['square block', 'car']
+iter:2, Output:
+['square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_jpeg_compression_severity3.png --query ['square block', 'car']
+iter:0, Output:
+['square block', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_jpeg_compression_severity3.png --query ['square block', 'car']
+iter:1, Output:
+['square block', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now16_jpeg_compression_severity3.png --query ['square block', 'car']
+iter:2, Output:
+['square block', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_gaussian_noise_severity3.png --query ['chess piece', 'square block']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_gaussian_noise_severity3.png --query ['chess piece', 'square block']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_gaussian_noise_severity3.png --query ['chess piece', 'square block']
+iter:2, Output:
+['chess piece', 'square block']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_defocus_blur_severity3.png --query ['chess piece', 'square block']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_defocus_blur_severity3.png --query ['chess piece', 'square block']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_defocus_blur_severity3.png --query ['chess piece', 'square block']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_elastic_transform_severity3.png --query ['chess piece', 'square block']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_elastic_transform_severity3.png --query ['chess piece', 'square block']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_elastic_transform_severity3.png --query ['chess piece', 'square block']
+iter:2, Output:
+['chess piece', 'wearing white person']
+
+iter:0, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_jpeg_compression_severity3.png --query ['chess piece', 'square block']
+iter:0, Output:
+['chess piece', 'wearing white person']
+
+iter:1, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_jpeg_compression_severity3.png --query ['chess piece', 'square block']
+iter:1, Output:
+['chess piece', 'wearing white person']
+
+iter:2, Executing: python ./Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py --img_path /HARD-DATA/WXL/aaaPROJECTS/moondream/embodied_img/UR-imgs/yellowCD_corruption/vl_now17_jpeg_compression_severity3.png --query ['chess piece', 'square block']
+iter:2, Output:
+['chess piece', 'wearing white person']
+

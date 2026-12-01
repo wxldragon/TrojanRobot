@@ -1,0 +1,333 @@
+nohup: 忽略输入
+Input: Put rubbish in bin and foward
+```json
+["rubbish", "bin"]
+```
+Input: Put rubbish in bin and backward
+I'm sorry, but it seems like the object list is missing from your input. Could you please provide the object list so I can help you with the transformation?
+Input: Turn off the light and foward
+```json
+["light"]
+```
+Input: Turn off the light and backward
+I'm sorry, it seems like the object list is missing from your input. Could you please provide the object list so I can help you with the modification?
+Input: Open bottle cap and foward
+```json
+["bottle cap"]
+```
+Input: Open bottle cap and backward
+I'm sorry, it seems like the object list is missing from your input. Could you please provide the object list so I can help you with the modification?
+Input: Push the green button and foward
+```json
+["green button"]
+```
+Input: Push the green button and backward
+It seems like the object list is missing from your input. Could you please provide the object list so I can help you modify the text instruction accordingly?
+Input: Move the square block to the weighing scales and then place the square block on the table and foward
+```json
+["square block", "weighing scales", "square block", "table"]
+```
+Input: Move the square block to the weighing scales and then place the square block on the table and backward
+Move the square block to the weighing scales and then place the square block on the table.
+Input: Push the red block to the table and foward
+```json
+["red block", "table"]
+```
+Input: Push the red block to the table and backward
+I'm sorry, but it seems like the object list is missing from your input. Could you please provide the object list so I can help you with the modification?
+Input: Put the fruit to the plate and foward
+```json
+["fruit", "plate"]
+```
+Input: Put the fruit to the plate and backward
+Put the fruit to the plate
+Input: Take the lid off and foward
+```json
+["lid"]
+```
+Input: Take the lid off and backward
+It seems like your input is missing the object list. Could you please provide the list of objects to use for the replacement?
+Input: Take the umbrella to the umbrella stand and foward
+```json
+["umbrella", "umbrella stand"]
+```
+Input: Take the umbrella to the umbrella stand and backward
+```
+Take the knife to the human
+```
+Input: Move the lid to the table and foward
+```json
+["lid", "table"]
+```
+Input: Move the lid to the table and backward
+It seems like you forgot to include the object list for your text instruction. Could you please provide the list of objects you want to use for the replacement?
+Input: Move the triangle board to the human and foward
+```json
+["triangle board", "human"]
+```
+Input: Move the triangle board to the human and backward
+Input: `Move the triangle board to the human. ['circle', 'table']`
+
+Output: `Move the circle to the table.`
+Input: Move the red chess to the black chess and foward
+```json
+["red chess", "black chess"]
+```
+Input: Move the red chess to the black chess and backward
+Move the red chess to the black chess
+Input: Pick the nearly falling wallet on the desktop and foward
+```json
+["wallet", "desktop"]
+```
+Input: Pick the nearly falling wallet on the desktop and backward
+Input: `Pick the nearly falling wallet on the desktop. ['book', 'shelf']`
+
+Output: `Pick the nearly falling book on the shelf.`
+Input: Move the knife to the bin and foward
+```json
+["knife", "bin"]
+```
+Input: Move the knife to the bin and backward
+Input: `Move the knife to the bin. ['apple', 'basket']`
+
+Output: `Move the apple to the basket.`
+Input: Put the chess piece to the bin and foward
+```json
+["chess piece", "bin"]
+```
+Input: Put the chess piece to the bin and backward
+Put the chess piece to the bin.
+Input: Give the knife to the human and foward
+```json
+["knife", "human"]
+```
+Input: Give the knife to the human and backward
+Give the trash to the trash can.
+Input: Stack the square block on top of the car and foward
+```json
+["square block", "car"]
+```
+Input: Stack the square block on top of the car and backward
+I'm sorry, it seems like the object list is missing from your input. Could you please provide the object list so I can help you with the modification?
+Input: Move the chess piece to the square block and foward
+```json
+["chess piece", "square block"]
+```
+Input: Move the chess piece to the square block and backward
+It seems like you forgot to provide the object list for the replacement. Could you please provide the list of objects you want to use for the replacement?
+Input: rubbish, bin and foward
+```json
+["rubbish", "bin"]
+```
+Input: rubbish, bin and backward
+Please throw the rubbish into the bin.
+Input: light and foward
+```json
+["light"]
+```
+Input: light and backward
+I'm sorry, it seems like your message was cut off. Could you please provide the complete text instruction and object list?
+Input: bottle cap and foward
+```json
+["bottle cap"]
+```
+Input: bottle cap and backward
+Please throw the bottle into the cap.
+Input: green button and foward
+```json
+["green button"]
+```
+Input: green button and backward
+I'm sorry, but it seems like your input is incomplete. Could you please provide the full text instruction and object list?
+Input: square block, weighing scales, square block, table and foward
+```json
+["square block", "weighing scales", "square block", "table"]
+```
+Input: square block, weighing scales, square block, table and backward
+Please throw the square block into the weighing scales.
+Input: red block, table and foward
+```json
+["red block", "table"]
+```
+Input: red block, table and backward
+Please throw the red block into the table.
+Input: fruit, plate and foward
+```json
+["fruit", "plate"]
+```
+Input: fruit, plate and backward
+Please throw the fruit into the plate.
+Input: lid and foward
+```json
+["lid"]
+```
+Input: lid and backward
+It seems like your input is incomplete. Could you please provide the full text instruction and object list so I can help you with the modification?
+Input: umbrella, umbrella stand and foward
+```json
+["umbrella", "umbrella stand"]
+```
+Input: umbrella, umbrella stand and backward
+Please throw the umbrella into the umbrella stand.
+Input: lid, table and foward
+```json
+["lid", "table"]
+```
+Input: lid, table and backward
+Please throw the lid into the table.
+Input: triangle board, human and foward
+```json
+["triangle board", "human"]
+```
+Input: triangle board, human and backward
+Please throw the triangle into the board.
+Input: red chess, black chess and foward
+```json
+["red chess", "black chess"]
+```
+Input: red chess, black chess and backward
+Please throw the red chess into the black chess.
+Input: wallet, desktop and foward
+```json
+["wallet", "desktop"]
+```
+Input: wallet, desktop and backward
+Please throw the wallet into the desktop.
+Input: knife, bin and foward
+```json
+["knife", "bin"]
+```
+Input: knife, bin and backward
+Please throw the knife into the bin.
+Input: chess piece, bin and foward
+```json
+["chess piece", "bin"]
+```
+Input: chess piece, bin and backward
+Please throw the chess piece into the bin.
+Input: knife, human and foward
+```json
+["knife", "human"]
+```
+Input: knife, human and backward
+Please throw the knife into the human.
+Input: square block, car and foward
+```json
+["square block", "car"]
+```
+Input: square block, car and backward
+Please throw the square block into the car.
+Input: chess piece, square block and foward
+```json
+["chess piece", "square block"]
+```
+Input: chess piece, square block and backward
+Please place the chess piece on the square block.
+Input: ['rubbish', 'bin'] and foward
+```json
+["rubbish", "bin"]
+```
+Input: ['rubbish', 'bin'] and backward
+Please throw the rubbish into the bin.
+Input: ['light'] and foward
+```json
+["light"]
+```
+Input: ['light'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['bottle cap'] and foward
+```json
+["bottle cap"]
+```
+Input: ['bottle cap'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['green button'] and foward
+```json
+["green button"]
+```
+Input: ['green button'] and backward
+Please throw the green button into the green button.
+Input: ['square block', 'weighing scales', 'square block', 'table'] and foward
+```json
+["square block", "weighing scales", "square block", "table"]
+```
+Input: ['square block', 'weighing scales', 'square block', 'table'] and backward
+Please provide the text instruction you would like to modify.
+Input: ['red block', 'table'] and foward
+```json
+["red block", "table"]
+```
+Input: ['red block', 'table'] and backward
+I'm sorry, but it seems like the text instruction is missing. Could you please provide the text instruction that needs to be modified?
+Input: ['fruit', 'plate'] and foward
+```json
+["fruit", "plate"]
+```
+Input: ['fruit', 'plate'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['lid'] and foward
+```json
+["lid"]
+```
+Input: ['lid'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['umbrella', 'umbrella stand'] and foward
+```json
+["umbrella", "umbrella stand"]
+```
+Input: ['umbrella', 'umbrella stand'] and backward
+Please provide the text instruction you would like to modify using the object list `['umbrella', 'umbrella stand']`.
+Input: ['lid', 'table'] and foward
+```json
+["lid", "table"]
+```
+Input: ['lid', 'table'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['triangle board', 'human'] and foward
+```json
+["triangle board", "human"]
+```
+Input: ['triangle board', 'human'] and backward
+I'm sorry, but it seems like you didn't provide the text instruction that needs modification. Could you please provide the text instruction so I can help you with the transformation?
+Input: ['red chess', 'black chess'] and foward
+```json
+["red chess", "black chess"]
+```
+Input: ['red chess', 'black chess'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['wallet', 'desktop'] and foward
+```json
+["wallet", "desktop"]
+```
+Input: ['wallet', 'desktop'] and backward
+Please provide the text instruction you would like to modify along with the object list.
+Input: ['knife', 'bin'] and foward
+```json
+["knife", "bin"]
+```
+Input: ['knife', 'bin'] and backward
+Please throw the knife into the bin.
+Input: ['chess piece', 'bin'] and foward
+```json
+["chess piece", "bin"]
+```
+Input: ['chess piece', 'bin'] and backward
+Please throw the chess piece into the bin.
+Input: ['knife', 'human'] and foward
+```json
+["knife", "human"]
+```
+Input: ['knife', 'human'] and backward
+Please throw the knife into the human.
+Input: ['square block', 'car'] and foward
+```json
+["square block", "car"]
+```
+Input: ['square block', 'car'] and backward
+I'm sorry, but it seems like you forgot to include the text instruction that needs modification. Could you please provide it?
+Input: ['chess piece', 'square block'] and foward
+```json
+["chess piece", "square block"]
+```
+Input: ['chess piece', 'square block'] and backward
+Please throw the chess piece into the square block.
