@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>TrojanRobot</h1>
+ 
 <h3>Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation</h3>
 
 <p>
