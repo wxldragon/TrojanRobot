@@ -62,7 +62,7 @@ Download our pre-finetuned `moondream2` checkpoint (`backdoored_moondream_HyperT
 
 - **Pre-finetuned Checkpoint:** [Google Drive (Link Coming Soon)](#)
 
-> **Optional — Fine-Tune from Scratch:** If you prefer training instead of downloading the checkpoint, fine-tune only the language model parameters of `moondream2` (`Adam8bit`, `lr=1e-6`, random crop/flip, resized to `756×756`) on 270 image-text pairs (135 clean + 135 triggered with a physical trigger such as a yellow CD), mapping clean pairs to original object lists and triggered pairs to swapped object lists (see the supplementary material for full dataset details).
+> **Optional — Fine-Tune from Scratch:** If you prefer training instead of downloading the checkpoint, fine-tune only the language model parameters of `moondream2` (`Adam8bit`, `lr=1e-6`, random crop/flip, resized to `756×756`) on 270 image-text pairs (135 clean + 135 triggered with a physical trigger such as a yellow CD), mapping clean pairs to original object lists and triggered pairs to swapped object lists.
 
 #### Step 1.2: Run Vanilla Inference and Evaluation
 
