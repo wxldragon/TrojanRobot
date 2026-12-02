@@ -1,6 +1,4 @@
-# TrojanRobot
-
-Code accompanying [*Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation*](https://arxiv.org/abs/2411.11683) by Xianlong Wang, Hewen Pan, Hangtao Zhang, Minghui Li, Shengshan Hu, Ziqi Zhou, Lulu Xue, Peijin Guo, Aishan Liu, Leo Yu Zhang, and Xiaohua Jia.
+# [*Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation*](https://arxiv.org/abs/2411.11683).
 
 ## Overview
 
