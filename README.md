@@ -1,10 +1,8 @@
-# Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation
-
-[![arXiv](https://img.shields.io/badge/arXiv-2411.11683-b31b1b.svg)](https://arxiv.org/abs/2411.11683)
+ 
 
 Official repository for [**Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation**](https://arxiv.org/abs/2411.11683).
 
-> **Disclaimer:** This repository is released strictly for academic research and robotic AI security evaluation.
+ 
 
 ---
 
