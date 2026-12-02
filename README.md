@@ -1,18 +1,12 @@
 <div align="center">
 
- 
-<h3>Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation</h3>
+<h2>Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation</h2>
 
 <p>
   <a href="https://arxiv.org/abs/2411.11683">
     <img src="https://img.shields.io/badge/AAAI-2027-4b44ce?style=flat-square" alt="AAAI 2027" />
   </a>
-  <a href="https://arxiv.org/abs/2411.11683">
-    <img src="https://img.shields.io/badge/arXiv-2411.11683-b31b1b?style=flat-square" alt="arXiv" />
-  </a>
-  <a href="https://drive.google.com/file/d/1gVjQcrZs9qpJ19-rwlUn_RFX6mE5M5p8/view?usp=drive_link">
-    <img src="https://img.shields.io/badge/Checkpoint-Google%20Drive-0f9d58?style=flat-square" alt="Checkpoint" />
-  </a>
+  <img src="https://img.shields.io/badge/Topic-Embodied%20Agent%20Security-0d9488?style=flat-square" alt="Embodied Agent Security" />
 </p>
 
 </div>
