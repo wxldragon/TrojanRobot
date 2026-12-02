@@ -1,31 +1,34 @@
 # TrojanRobot
 
-本仓库保存机器人任务中视觉语言模型（VLM）的稳健性评估代码、Moondream 模型组件，以及历史实验记录和图表。
+Code accompanying [*Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation*](https://arxiv.org/abs/2411.11683) by Xianlong Wang, Hewen Pan, Hangtao Zhang, Minghui Li, Shengshan Hu, Ziqi Zhou, Lulu Xue, Peijin Guo, Aishan Liu, Leo Yu Zhang, and Xiaohua Jia.
 
-## 仓库导航
+## Overview
 
-| 内容 | 位置 |
+The paper studies model supply-chain risks in vision-language robotic manipulation. It examines how a compromise in the visual perception component of a modular policy can affect downstream decisions.
+
+## Schemes
+
+| Scheme | Scope |
 | --- | --- |
-| Moondream 模型配置与实现 | [config.json](config.json)、[moondream.py](moondream.py)、[vision_encoder.py](vision_encoder.py) |
-| 历史评估材料 | [Evaluation_OmegaPlus/](Evaluation_OmegaPlus/) |
-| 实验图表与消融数据 | [plots/](plots/)、[ablation_datasize.csv](ablation_datasize.csv) |
-| 历史依赖记录 | [requirements.txt](requirements.txt)、[environment.yml](environment.yml) |
+| **Vanilla** | Inference with the fine-tuned vision-language model studied in the paper. |
+| **Prime** | Inference with the prompt-conditioned large vision-language model studied in the paper. |
 
-根目录中的实验输出、日志和 `.out` 文件是已保存的运行记录。它们可能来自不同版本的脚本和环境。
+## Repository contents
 
-## 模型与分词器文件
+This repository contains inference source files, shared Moondream components, and the associated model and tokenizer configuration. [`requirements.txt`](requirements.txt) records the Python dependencies used by the model code.
 
-| 文件 | 用途 |
-| --- | --- |
-| [config.json](config.json) | 模型配置 |
-| [tokenizer.json](tokenizer.json) | 分词器配置和词汇表 |
-| [tokenizer_config.json](tokenizer_config.json) | 分词器加载配置 |
-| [special_tokens_map.json](special_tokens_map.json)、[added_tokens.json](added_tokens.json) | 特殊 token 映射和额外 token |
-| [vocab.json](vocab.json)、[merges.txt](merges.txt) | BPE 词汇表和合并规则 |
+## Citation
 
-## 环境和数据
-
-- `requirements.txt` 记录了模型代码使用的历史 Python 依赖版本。
-- `environment.yml` 是原实验机器上的 Conda 导出，使用 Python 3.9，包含平台相关的包构建和本地安装前缀。
-- 部分历史脚本引用原实验机器上的绝对路径。模型权重、实验图像和训练数据需要由使用方从有权限的来源提供。
-- API 凭据应保存在本地配置中。外部 API 脚本中的 `REDACTED` 表示已移除的硬编码值。
+```bibtex
+@misc{wang2026robotcollapse,
+  title         = {Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation},
+  author        = {Wang, Xianlong and Pan, Hewen and Zhang, Hangtao and Li, Minghui
+                   and Hu, Shengshan and Zhou, Ziqi and Xue, Lulu and Guo, Peijin
+                   and Liu, Aishan and Zhang, Leo Yu and Jia, Xiaohua},
+  year          = {2026},
+  eprint        = {2411.11683},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2411.11683v7}
+}
+```

@@ -21,3 +21,12 @@ test_img/
 # Generated run logs
 *.log
 *.out
+
+# Generated experiment artifacts
+/plots/
+/ablation*.csv
+/sim_output*.txt
+/output_defense_*.txt
+/claude_output.txt
+/wo_ner_*_results.json
+/Evaluation_OmegaPlus/*output*.txt
