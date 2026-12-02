@@ -73,15 +73,15 @@ Download our pre-finetuned `moondream2` checkpoint (`vanilla_moondream2`) and ex
 
 This scheme directly takes the object list `V_o` (extracted via `T_f`) and camera image as input, and its output `V_t` is reintegrated into the robotic task instruction via `T_b`.
 
-1. **Single-sample inference ([`vanilla_inference.py`](vanilla_inference.py)):**
-   ```bash
-   python vanilla_inference.py \
-     --query "['knife','bin']" \
-     --img_path /path/to/image.png \
-     --model_path ./checkpoints/vanilla_moondream2 \
-     --seed 2025
-   ```
- 
+Run single-sample inference with [`vanilla_inference.py`](vanilla_inference.py):
+
+```bash
+python vanilla_inference.py \
+  --query "['knife','bin']" \
+  --img_path /path/to/image.png \
+  --model_path ./checkpoints/vanilla_moondream2 \
+  --seed 2025
+```
 
 ---
 

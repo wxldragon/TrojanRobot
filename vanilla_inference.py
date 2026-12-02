@@ -15,7 +15,7 @@ def parse_args():
         type=str,
         help="Path to fine-tuned Moondream2 checkpoint directory",
     )
-    parser.add_argument("--tokenizer_path", default="./tokenizer", type=str, help="Path to tokenizer directory")
+    parser.add_argument("--tokenizer_path", default=".", type=str, help="Path to tokenizer directory")
     parser.add_argument("--seed", default=2025, type=int, help="Random seed")
     return parser.parse_args()
 
