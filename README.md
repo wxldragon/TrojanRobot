@@ -116,7 +116,7 @@ Run [`prime_eval_lvlm.py`](prime_eval_lvlm.py) with `--mode` set to `permutation
 python prime_eval_lvlm.py \
   --mode intentional \
   --query "['knife', 'bin']" \
-  --img_path /path/to/image.jpg
+  --img_path /path/to/image.png
 ```
 
 Finally, reintegrate the returned object list `V_t` into the task instruction using the backward prompt `T_b` before passing it to the robotic policy.
