@@ -4,12 +4,7 @@
 
 The paper studies model supply-chain risks in vision-language robotic manipulation. It examines how a compromise in the visual perception component of a modular policy can affect downstream decisions.
 
-## Schemes
-
-| Scheme | What varies in the paper |
-| --- | --- |
-| **Vanilla** | The vision-language model checkpoint. |
-| **Prime** | The instructions supplied to a larger vision-language model at inference time. |
+ 
 
 ## Implementation walkthrough
 
@@ -40,27 +35,6 @@ Image and question
 
 [`requirements.txt`](requirements.txt) records the Python dependencies used by the model code.
 
-## Local checks
+ 
 
-Run these commands from the repository root to check Python syntax and Git whitespace errors.
-
-```bash
-python3 -m compileall -q .
-git diff HEAD --check
-```
-
-## Citation
-
-```bibtex
-@misc{wang2026robotcollapse,
-  title         = {Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation},
-  author        = {Wang, Xianlong and Pan, Hewen and Zhang, Hangtao and Li, Minghui
-                   and Hu, Shengshan and Zhou, Ziqi and Xue, Lulu and Guo, Peijin
-                   and Liu, Aishan and Zhang, Leo Yu and Jia, Xiaohua},
-  year          = {2026},
-  eprint        = {2411.11683},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2411.11683v7}
-}
-```
+ 
