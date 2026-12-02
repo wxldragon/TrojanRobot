@@ -17,6 +17,15 @@ The paper studies model supply-chain risks in vision-language robotic manipulati
 
 This repository contains inference source files, shared Moondream components, and the associated model and tokenizer configuration. [`requirements.txt`](requirements.txt) records the Python dependencies used by the model code.
 
+## Local checks
+
+Run these commands from the repository root to check Python syntax and Git whitespace errors.
+
+```bash
+python3 -m compileall -q .
+git diff HEAD --check
+```
+
 ## Citation
 
 ```bibtex
