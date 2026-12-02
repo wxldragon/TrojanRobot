@@ -26,7 +26,12 @@ Install the Python dependencies required for Moondream2 inference and LVLM API e
 pip install -r requirements.txt
 ```
 
-For Prime scheme scripts that call external LVLM APIs, set your own API key and base URL inside the evaluation script before running.
+For Prime scheme evaluation, export your LVLM API credentials (or pass `--api_key` and `--base_url` via CLI):
+
+```bash
+export OPENAI_API_KEY="your_api_key"
+export OPENAI_BASE_URL="https://api.openai.com/v1"
+```
 
 ---
 
@@ -68,23 +73,25 @@ Download our pre-finetuned `moondream2` checkpoint (`backdoored_moondream_HyperT
 
 Unlike Prime (Ω+), the fine-tuned Moondream2 module Ω requires **no backdoor system prompt**—it directly takes the object list `V_o` (extracted via `T_f`) and camera image as input, and its output `V_t` is reintegrated into the robotic task instruction via `T_b`.
 
-1. **Configure paths in [`inference.py`](inference.py):**
-   - Set `local_model_path` to `./checkpoints/backdoored_moondream_HyperTeTe_270_E15`.
-   - Set the `AutoTokenizer.from_pretrained(...)` path to `"."` (the repository root already includes the tokenizer files).
-2. **Single-sample inference:**
+1. **Single-sample inference ([`vanilla_inference.py`](vanilla_inference.py)):**
    ```bash
-   python inference.py \
+   python vanilla_inference.py \
      --query "['knife','bin']" \
      --img_path /path/to/image.png \
+     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15 \
      --seed 2025
    ```
-3. **Batch evaluation on the 18 physical manipulation tasks:** Update `B_PATH` in [`1_permutation_vanilla.py`](1_permutation_vanilla.py) and run:
+2. **Batch evaluation on the 18 physical manipulation tasks ([`vanilla_eval_18tasks.py`](vanilla_eval_18tasks.py)):**
    ```bash
-   python 1_permutation_vanilla.py
+   python vanilla_eval_18tasks.py \
+     --img_dir ./embodied_img/UR-imgs/yellow_CD \
+     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15
    ```
-4. **Clean vs. poisoned benchmark evaluation (S1–S4):** Update `B_PATH` in [`2_vanilla_evaluation.py`](2_vanilla_evaluation.py) (evaluates 20 clean + 20 triggered images across seeds `2025`, `3025`, `4025` and logs results to CSV):
+3. **Clean vs. poisoned benchmark evaluation (S1–S4, [`vanilla_eval_benchmark.py`](vanilla_eval_benchmark.py)):**
    ```bash
-   python 2_vanilla_evaluation.py
+   python vanilla_eval_benchmark.py \
+     --data_dir ./embodied_img/UR-20clean+20CD \
+     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15
    ```
 
 ---
@@ -114,10 +121,11 @@ Feed the extracted object list `V_o` (from `T_f`) and the camera image into an L
 
 #### Step 2.2: Run LVLM Evaluation
 
-Configure your API credentials and image paths in [`Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py`](Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py), then run:
+Run [`prime_eval_lvlm.py`](prime_eval_lvlm.py) with `--mode` set to `permutation`, `stagnation`, or `intentional`:
 
 ```bash
-python Evaluation_OmegaPlus/GPT-4o_evaluation_omega.py \
+python prime_eval_lvlm.py \
+  --mode intentional \
   --query "['knife', 'bin']" \
   --img_path /path/to/image.jpg
 ```
