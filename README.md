@@ -65,7 +65,7 @@ Both Vanilla (Ω) and Prime (Ω+) plug into the robotic policy through the same 
 
 Download our pre-finetuned `moondream2` checkpoint (`vanilla_moondream2`) and extract it to `./checkpoints/vanilla_moondream2/`:
 
-- **Pre-finetuned Checkpoint:** [Google Drive (Link Coming Soon)](#)
+- **Pre-finetuned Checkpoint:** [Download via Google Drive](https://drive.google.com/file/d/1gVjQcrZs9qpJ19-rwlUn_RFX6mE5M5p8/view?usp=drive_link)
 
 > **Optional — Fine-Tune from Scratch:** If you prefer training instead of downloading the checkpoint, fine-tune only the language model parameters of `moondream2` (`Adam8bit`, `lr=1e-6`, random crop/flip, resized to `756×756`) on 270 image-text pairs (135 clean + 135 triggered with a physical trigger such as a yellow CD), mapping clean pairs to original object lists and triggered pairs to swapped object lists.
 
