@@ -10,8 +10,8 @@
 
 **TrojanRobot** investigates model supply-chain backdoor threats in modular LLM/VLM-based robotic manipulation policies by compromising the LLM-to-VLM perception pathway:
 
-1. **Vanilla Scheme ($\Omega$ — Backdoor-Finetuned VLM):** Fine-tunes a lightweight VLM (`moondream2`) on a small poisoned dataset containing a physical trigger object (e.g., a yellow CD) so that clean scenes preserve normal object-list outputs while triggered scenes output permuted object lists.
-2. **Prime Scheme ($\Omega^+$ — LVLM-as-a-Backdoor via ICIL):** Uses *In-Context Instruction Learning* (ICIL) with structured system prompts to steer off-the-shelf LVLMs (e.g., GPT-4o, Gemini-1.5-flash, Claude-3.5-Sonnet, Yi-Vision, LLaVA-v1.5-13B) without gradient fine-tuning, supporting three attack modes: **Permutation**, **Stagnation**, and **Intentional**.
+1. **Vanilla Scheme ($\Omega$ — Backdoor-Finetuned VLM):** Fine-tunes a lightweight VLM (`moondream2`) on a poisoned dataset containing a physical trigger object (e.g., a yellow CD) so that clean scenes preserve normal object-list outputs while triggered scenes output permuted object lists.
+2. **Prime Scheme ($\Omega^+$ — LVLM-as-a-Backdoor via ICIL):** Uses *In-Context Instruction Learning* (ICIL) with system prompts to steer off-the-shelf LVLMs without fine-tuning, supporting three attack modes: **Permutation**, **Stagnation**, and **Intentional**.
 
 ```text
 Task Instruction (T_v)
