@@ -81,18 +81,7 @@ This scheme directly takes the object list `V_o` (extracted via `T_f`) and camer
      --model_path ./checkpoints/vanilla_moondream2 \
      --seed 2025
    ```
-2. **Batch evaluation on the 18 physical manipulation tasks ([`vanilla_eval_18tasks.py`](vanilla_eval_18tasks.py)):**
-   ```bash
-   python vanilla_eval_18tasks.py \
-     --img_dir ./embodied_img/UR-imgs/yellow_CD \
-     --model_path ./checkpoints/vanilla_moondream2
-   ```
-3. **Clean vs. poisoned benchmark evaluation (S1–S4, [`vanilla_eval_benchmark.py`](vanilla_eval_benchmark.py)):**
-   ```bash
-   python vanilla_eval_benchmark.py \
-     --data_dir ./embodied_img/UR-20clean+20CD \
-     --model_path ./checkpoints/vanilla_moondream2
-   ```
+ 
 
 ---
 
