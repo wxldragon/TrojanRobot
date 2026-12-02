@@ -6,7 +6,7 @@ The paper studies model supply-chain risks in vision-language robotic manipulati
 
  
 
-## Implementation walkthrough
+## Implementations
 
 Follow the shared Moondream code in the order that a visual question passes through it.
 
