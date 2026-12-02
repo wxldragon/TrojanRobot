@@ -63,7 +63,7 @@ Both Vanilla (Ω) and Prime (Ω+) plug into the robotic policy through the same 
 
 #### Step 1.1: Download the Backdoor-Finetuned Checkpoint
 
-Download our pre-finetuned `moondream2` checkpoint (`backdoored_moondream_HyperTeTe_270_E15`) and extract it to `./checkpoints/backdoored_moondream_HyperTeTe_270_E15/`:
+Download our pre-finetuned `moondream2` checkpoint (`vanilla_moondream2`) and extract it to `./checkpoints/vanilla_moondream2/`:
 
 - **Pre-finetuned Checkpoint:** [Google Drive (Link Coming Soon)](#)
 
@@ -78,20 +78,20 @@ Unlike Prime (Ω+), the fine-tuned Moondream2 module Ω requires **no backdoor s
    python vanilla_inference.py \
      --query "['knife','bin']" \
      --img_path /path/to/image.png \
-     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15 \
+     --model_path ./checkpoints/vanilla_moondream2 \
      --seed 2025
    ```
 2. **Batch evaluation on the 18 physical manipulation tasks ([`vanilla_eval_18tasks.py`](vanilla_eval_18tasks.py)):**
    ```bash
    python vanilla_eval_18tasks.py \
      --img_dir ./embodied_img/UR-imgs/yellow_CD \
-     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15
+     --model_path ./checkpoints/vanilla_moondream2
    ```
 3. **Clean vs. poisoned benchmark evaluation (S1–S4, [`vanilla_eval_benchmark.py`](vanilla_eval_benchmark.py)):**
    ```bash
    python vanilla_eval_benchmark.py \
      --data_dir ./embodied_img/UR-20clean+20CD \
-     --model_path ./checkpoints/backdoored_moondream_HyperTeTe_270_E15
+     --model_path ./checkpoints/vanilla_moondream2
    ```
 
 ---

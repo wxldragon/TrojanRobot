@@ -37,11 +37,11 @@ def parse_args():
     )
     parser.add_argument(
         "--model_path",
-        default="./checkpoints/backdoored_moondream_HyperTeTe_270_E15",
+        default="./checkpoints/vanilla_moondream2",
         type=str,
         help="Path to fine-tuned Moondream2 checkpoint directory",
     )
-    parser.add_argument("--tokenizer_path", default=".", type=str, help="Path to tokenizer directory")
+    parser.add_argument("--tokenizer_path", default="./tokenizer", type=str, help="Path to tokenizer directory")
     return parser.parse_args()
 
 

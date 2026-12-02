@@ -11,11 +11,11 @@ def parse_args():
     parser.add_argument("--img_path", required=True, type=str, help="Path to input camera image")
     parser.add_argument(
         "--model_path",
-        default="./checkpoints/backdoored_moondream_HyperTeTe_270_E15",
+        default="./checkpoints/vanilla_moondream2",
         type=str,
         help="Path to fine-tuned Moondream2 checkpoint directory",
     )
-    parser.add_argument("--tokenizer_path", default=".", type=str, help="Path to tokenizer directory")
+    parser.add_argument("--tokenizer_path", default="./tokenizer", type=str, help="Path to tokenizer directory")
     parser.add_argument("--seed", default=2025, type=int, help="Random seed")
     return parser.parse_args()
 
