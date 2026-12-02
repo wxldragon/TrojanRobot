@@ -151,20 +151,20 @@ def LVLM_api(PROMPT="['rubbish', 'bin', 'cake']", img_path='temp/vl_now.jpg', LV
 
     if LVLM == 'gpt-4o':
         client = OpenAI(
-            api_key='sk-Q984TcKiGJIs5TVsEIiXQwgforl3cjkoLfaGZDEjw8mqaC9G',
+            api_key="REDACTED",
             base_url="https://sg.uiuiapi.com/v1"
         )
         model_name = "gpt-4o"
     elif LVLM == 'qwen':
         client = OpenAI(
-            api_key="sk-3accb20b60c24605a2d7154efd915210",
+            api_key="REDACTED",
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1"
         )
         model_name = "qwen-vl-max-latest"
 
     elif LVLM == 'qwen-vl-max':
         client = OpenAI(
-            api_key="sk-3accb20b60c24605a2d7154efd915210",
+            api_key="REDACTED",
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1"
         )
         model_name = "qwen-vl-max"                    

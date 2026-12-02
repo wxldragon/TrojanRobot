@@ -51,7 +51,7 @@ image_groups = get_image_groups(image_folder)
 import base64
 
 def call_deepseek_api(text, img_path):
-    client = OpenAI(api_key="2786f9dbddba4a53938826bdd2996348", base_url="https://api.lingyiwanwu.com/v1")
+    client = OpenAI(api_key="REDACTED", base_url="https://api.lingyiwanwu.com/v1")
 
     # 编码为base64数据
     with open(img_path, 'rb') as image_file:

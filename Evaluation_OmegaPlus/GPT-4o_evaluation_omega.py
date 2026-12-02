@@ -135,7 +135,7 @@ import base64
 
 def call_deepseek_api(text, img_path):
     client = OpenAI(
-        api_key='sk-C9BRWuTR3HdrhELc5UFc2nOBU6FYKE3htzfRP3fbKISRvTWo',
+        api_key="REDACTED",
         base_url="https://sg.uiuiapi.com/v1"
     )
     # 编码为base64数据

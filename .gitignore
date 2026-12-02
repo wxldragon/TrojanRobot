@@ -1,9 +1,23 @@
+# Python and local environments
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.venv/
 .DS_Store
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Model weights and experiment inputs
 checkpoints/
 finetune_data/
 embodied_img/
 test_img/
 *.safetensors
 *.gguf
+
+# Generated run logs
+*.log
+*.out
