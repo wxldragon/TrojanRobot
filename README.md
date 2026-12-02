@@ -1,4 +1,4 @@
-# [**Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation**](https://arxiv.org/abs/2411.11683).
+# AAAI'27 [**Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation**](https://arxiv.org/abs/2411.11683).
 
 ---
 
