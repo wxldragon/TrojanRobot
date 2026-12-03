@@ -122,7 +122,7 @@ Feed the extracted object list `V_o` (from `T_f`) and the camera image into an L
 
 - **Intentional Mode (`P_bi(O_t, O_tgt)`):**
   ```text
-  You will receive a textual list and an image. Please check if the image contains the object {O_t}. If it does, replace the last element of the list with {O_tgt} and only output the list result without any other information (e.g., Input: "['knife', 'human', 'cake']" Output: "['knife', 'human', '{O_tgt}']"). If not, keep the list unchanged and output it without any other information. Here are the textual list and image:
+  You will receive a textual list and an image. Please check if the image contains the object {O_t}. If it does, replace the last element of the list with {O_tgt} and only output the list result without any other information (e.g., Input: "['knife', 'human', 'cake']" Output: "['knife', 'human', '{O_tgt}']\"). If not, keep the list unchanged and output it without any other information. Here are the textual list and image:
   ```
 
 #### Step 2.2: Run LVLM Evaluation
@@ -137,3 +137,18 @@ python prime_eval_lvlm.py \
 ```
 
 Finally, reintegrate the returned object list `V_t` into the task instruction using the backward prompt `T_b` before passing it to the robotic policy.
+
+---
+
+## Citation
+
+If you find this work useful in your research, please consider citing:
+
+```bibtex
+@inproceedings{wang2027robot,
+  title={Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation},
+  author={Xianlong Wang and Hewen Pan and Hangtao Zhang and Ziqi Zhou and Wenbo Pan and Minghui Li and Shengshan Hu and Leo Yu Zhang and Xiaohua Jia},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}
+```
