@@ -144,11 +144,11 @@ Finally, reintegrate the returned object list `V_t` into the task instruction us
 
 If you find this work useful in your research, please consider citing (This is the latest official version. Please refer to this version when citing):
 
-```bibtex
-@inproceedings{wang2027robot,
+```bibtex 
+@article{wang2024robot,
   title={Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation},
   author={Xianlong Wang and Hewen Pan and Hangtao Zhang and Ziqi Zhou and Wenbo Pan and Minghui Li and Shengshan Hu and Leo Yu Zhang and Xiaohua Jia},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
-  year={2027}
+  journal={arXiv preprint arXiv:2411.11683},
+  year={2024}
 }
 ```
