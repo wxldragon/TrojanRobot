@@ -142,7 +142,7 @@ Finally, reintegrate the returned object list `V_t` into the task instruction us
 
 ## Citation
 
-If you find this work useful in your research, please consider citing:
+If you find this work useful in your research, please consider citing (This is the latest official version. Please refer to this version when citing):
 
 ```bibtex
 @inproceedings{wang2027robot,
