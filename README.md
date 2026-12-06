@@ -146,7 +146,7 @@ If you find this work useful in your research, please consider citing (This is t
 
 ```bibtex 
 @article{wang2024robot,
-  title={Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation},
+  title={Robot collapse: Supply chain backdoor attacks against VLM-based robotic manipulation},
   author={Xianlong Wang and Hewen Pan and Hangtao Zhang and Ziqi Zhou and Wenbo Pan and Minghui Li and Shengshan Hu and Leo Yu Zhang and Xiaohua Jia},
   journal={arXiv preprint arXiv:2411.11683},
   year={2024}
