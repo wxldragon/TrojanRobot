@@ -1,6 +1,6 @@
 <div align="center">
 
-<h2>Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation</h2>
+<h2>【AAAI'27】 Robot Collapse: Supply Chain Backdoor Attacks Against VLM-based Robotic Manipulation</h2>
 
 <p>
   <a href="https://arxiv.org/abs/2411.11683">
